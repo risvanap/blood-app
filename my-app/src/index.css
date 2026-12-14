@@ -1,27 +1,33 @@
 /* =========================================================
-   BLOODBRIDGE DESIGN SYSTEM & GLOBAL STYLES
+   DYS REDLINK — PREMIUM CLINICAL DESIGN SYSTEM
    ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-  /* Primary Crimson & Ruby Palette */
-  --primary: #e63946;
-  --primary-hover: #d00000;
-  --primary-active: #9d0208;
-  --primary-light: #ff758f;
-  --primary-glow: rgba(230, 57, 70, 0.35);
-  --primary-subtle: rgba(230, 57, 70, 0.08);
-  --primary-subtle-border: rgba(230, 57, 70, 0.2);
+  /* Primary Ruby-Crimson Lifeline Palette */
+  --primary: #e11d48;
+  --primary-hover: #be123c;
+  --primary-active: #9f1239;
+  --primary-light: #fb7185;
+  --primary-glow: rgba(225, 29, 72, 0.28);
+  --primary-subtle: rgba(225, 29, 72, 0.08);
+  --primary-subtle-border: rgba(225, 29, 72, 0.22);
 
-  /* Functional Accents */
-  --accent-wa: #25d366;
-  --accent-wa-hover: #1ebd5a;
-  --accent-wa-subtle: rgba(37, 211, 102, 0.12);
+  /* Functional Accents (Controlled Saturation) */
+  --accent-wa: #16a34a;
+  --accent-wa-hover: #15803d;
+  --accent-wa-subtle: rgba(22, 163, 74, 0.1);
+  --accent-wa-border: rgba(22, 163, 74, 0.26);
 
-  --accent-call: #0ea5e9;
-  --accent-call-hover: #0284c7;
-  --accent-call-subtle: rgba(14, 165, 233, 0.12);
+  --accent-call: #0284c7;
+  --accent-call-hover: #0369a1;
+  --accent-call-subtle: rgba(2, 132, 199, 0.1);
+  --accent-call-border: rgba(2, 132, 199, 0.26);
+
+  --accent-sms: #d97706;
+  --accent-sms-subtle: rgba(217, 119, 6, 0.1);
+  --accent-sms-border: rgba(217, 119, 6, 0.26);
 
   --accent-success: #10b981;
   --accent-success-subtle: rgba(16, 185, 129, 0.12);
@@ -29,75 +35,86 @@
   --accent-warning: #f59e0b;
   --accent-danger: #ef4444;
 
-  /* Surfaces & Backgrounds (Light Theme Default) */
-  --bg-main: #f4f6fb;
-  --bg-gradient-start: #fbfbfd;
-  --bg-gradient-end: #edf1f8;
+  /* Light Surfaces — Warm Alabaster Medical */
+  --bg-main: #f4f5f8;
+  --bg-elevated: #ffffff;
   --card-bg: #ffffff;
-  --card-bg-glass: rgba(255, 255, 255, 0.88);
-  --card-border: #e2e8f0;
-  --card-hover-border: #cbd5e1;
+  --card-bg-glass: rgba(255, 255, 255, 0.84);
+  --card-border: rgba(15, 23, 42, 0.08);
+  --card-hover-border: rgba(225, 29, 72, 0.26);
+  --card-inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.85);
 
-  /* Text & Labels */
+  /* Typography Ink */
   --text-main: #0f172a;
   --text-secondary: #475569;
-  --text-muted: #94a3b8;
+  --text-muted: #64748b;
   --text-inverse: #ffffff;
 
   /* Inputs & Interactive */
   --input-bg: #f8fafc;
-  --input-border: #cbd5e1;
-  --input-focus-border: #e63946;
-  --input-focus-ring: rgba(230, 57, 70, 0.2);
+  --input-border: rgba(15, 23, 42, 0.12);
+  --input-focus-border: #e11d48;
+  --input-focus-ring: rgba(225, 29, 72, 0.16);
 
-  /* Elevation Shadows */
-  --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
-  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.04);
-  --shadow-lg: 0 14px 34px rgba(15, 23, 42, 0.08), 0 4px 10px rgba(15, 23, 42, 0.04);
-  --shadow-crimson: 0 8px 24px rgba(230, 57, 70, 0.28);
+  /* Layered Elevation Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.05), 0 12px 28px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.1), 0 24px 48px rgba(15, 23, 42, 0.06);
+  --shadow-crimson: 0 6px 20px rgba(225, 29, 72, 0.26);
 
-  /* Geometry & Metrics */
+  /* Geometry */
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 18px;
-  --radius-xl: 24px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
   --radius-pill: 9999px;
 
-  /* Fonts */
+  /* Typography */
   --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-smooth: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-spring: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --transition-fast: 0.16s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.26s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* --- Dark Theme Overrides --- */
+/* --- Dark Theme: Obsidian Clinical --- */
 [data-theme='dark'] {
-  --bg-main: #0a0e1a;
-  --bg-gradient-start: #0a0e1a;
-  --bg-gradient-end: #121829;
-  --card-bg: #141c30;
-  --card-bg-glass: rgba(20, 28, 48, 0.85);
-  --card-border: rgba(255, 255, 255, 0.08);
-  --card-hover-border: rgba(230, 57, 70, 0.35);
+  --accent-wa: #22c55e;
+  --accent-wa-subtle: rgba(34, 197, 94, 0.12);
+  --accent-wa-border: rgba(34, 197, 94, 0.28);
 
-  --text-main: #f8fafc;
+  --accent-call: #38bdf8;
+  --accent-call-subtle: rgba(56, 189, 248, 0.12);
+  --accent-call-border: rgba(56, 189, 248, 0.28);
+
+  --accent-sms: #fbbf24;
+  --accent-sms-subtle: rgba(251, 191, 36, 0.12);
+  --accent-sms-border: rgba(251, 191, 36, 0.28);
+
+  --bg-main: #080a0f;
+  --bg-elevated: #10141e;
+  --card-bg: #121622;
+  --card-bg-glass: rgba(14, 18, 28, 0.84);
+  --card-border: rgba(255, 255, 255, 0.075);
+  --card-hover-border: rgba(225, 29, 72, 0.38);
+  --card-inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+
+  --text-main: #f1f5f9;
   --text-secondary: #94a3b8;
   --text-muted: #64748b;
 
-  --input-bg: #0f1524;
-  --input-border: #232d44;
-  --input-focus-border: #ff4d6d;
-  --input-focus-ring: rgba(255, 77, 109, 0.25);
+  --input-bg: #0c0f18;
+  --input-border: rgba(255, 255, 255, 0.1);
+  --input-focus-border: #fb7185;
+  --input-focus-ring: rgba(225, 29, 72, 0.24);
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
-  --shadow-crimson: 0 8px 28px rgba(230, 57, 70, 0.45);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.72);
+  --shadow-crimson: 0 8px 26px rgba(225, 29, 72, 0.38);
 
-  --primary-subtle: rgba(230, 57, 70, 0.16);
-  --primary-subtle-border: rgba(230, 57, 70, 0.3);
+  --primary-subtle: rgba(225, 29, 72, 0.14);
+  --primary-subtle-border: rgba(225, 29, 72, 0.28);
 }
 
 /* Base Resets */
@@ -116,9 +133,9 @@ html {
 body {
   font-family: var(--font-body);
   background-color: var(--bg-main);
-  background-image: 
-    radial-gradient(at 0% 0%, rgba(230, 57, 70, 0.08) 0px, transparent 50%),
-    radial-gradient(at 100% 100%, rgba(37, 211, 102, 0.05) 0px, transparent 50%);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(225, 29, 72, 0.09), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 95% 105%, rgba(2, 132, 199, 0.05), transparent 60%);
   background-attachment: fixed;
   color: var(--text-main);
   min-height: 100vh;
@@ -128,26 +145,40 @@ body {
   transition: background-color var(--transition-smooth), color var(--transition-smooth);
 }
 
+/* Accessible Keyboard Focus */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
 /* Scrollbar Customization */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--bg-main);
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--card-border);
+  background: rgba(148, 163, 184, 0.25);
   border-radius: var(--radius-pill);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--text-muted);
+  background: rgba(148, 163, 184, 0.45);
 }
 
 ::selection {
   background-color: var(--primary);
   color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
